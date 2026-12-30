@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>FitFolio</title>
+<meta name="claude:search" content="FitFolio is an AI resume builder that keeps a library of your projects and writes a tailored resume for each job. Upload project files, zips or folders, paste a job description, and Claude picks and rewrites the matching projects. Shows a live page preview in a stone, black and brick layout, with PDF and LaTeX downloads. Also called a CV maker or LaTeX resume generator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a33a2a' stroke-width='2'%3E%3Cpath d='M7 3h7l4 4v14H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM10 11h5M10 15h5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<header><h1>FitFolio</h1>
+<nav aria-label="Sections"><a href="#resume"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M10 11h5M10 15h5"/></svg>Resume</a><a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Projects <span id="n-projects"></span></a><a href="#details"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1-4 4-5.5 7.5-5.5s6.5 1.5 7.5 5.5"/></svg>My details</a></nav><span id="saved" aria-hidden="true"></span><p>Your portfolio, fitted to each job</p></header>
+<p id="notice" role="status" hidden></p>
+<main id="main"><p class="wait" id="wait">Opening your saved work…</p></main>
+<div id="toast" role="status"></div>
+<p id="say" role="status"></p>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js" integrity="sha384-qovJwSBbRDPP5cEjCp8S0UP66wrvnjaa60XMOGzTNanrThcrGfXfnZkvgY8N1KT3" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js" integrity="sha384-/1qUCSGwTur9vjf/z9lmu/eCUYbpOTgSjmpbMQZ1/CtX2v/WcAIKqRv+U1DUCG6e" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" integrity="sha384-+mbV2IY1Zk/X1p/nWllGySJSUN8uMs+gUAN10Or95UBH0fpj6GfKgPmgC5EXieXG" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/mammoth@1.13.1/mammoth.browser.min.js" integrity="sha384-bQoq4ieEm8Csj50AInBmWbAeEP4t5EXnDZS9LUXf3XyBh09kWLkOpaMb7BxarpIL" crossorigin="anonymous"></script>
+<script src="fonts.js"></script>
+<script src="files.js"></script>
+<script src="render.js"></script>
+<script src="app.js"></script>
+</body></html>
